@@ -54,6 +54,7 @@ tags: [Research, Publication, Rigid Body, Deformation, Layered, Spring-Mass, FEM
         <div class="row links">
             <a href="/pdfs/Enriching_Rigid_Body_Animation_with_Layered_Dynamic_Deformations.pdf">Download PDF</a><br>
             <a href="/misc/2026-Layered.bib">BibTex</a><br>
+            <a href="https://codeberg.org/FiniteFractal/uChaos">Code</a><br>
         </div>
     </div>
     <!-- Container for abstract, citation -->

@@ -29,6 +29,24 @@ permalink: /research/
 </style>
 
 <!-- Each entree is a div of class row with 2 divs in of class "column image" and "column info" -->
+<!-- MIG 2026 - Layered Deformation -->
+<div class="row">
+    <!-- The cover image -->
+    <div class="column image">
+        <a href="2026/12/6/LayeredDeformation.html">
+        <img src="/imgs/2026-Layered-movie.jpg">
+        </a>
+    </div>
+    <!-- Citation -->
+    <div class="column info">
+        A. Dahl and A. W. Bargteil<br>
+        <a href="2026/12/6/LayeredDeformation.html">
+        <b>"Enriching Rigid Body Animation with Layered Dynamic Deformations."</b><br>
+        </a>
+        ACM SIGGRAPH Conference on <i>Motion, Interaction and Games 2026</i><br>
+    </div>
+</div>
+
 <!-- MIG 2019 - Early Termination -->
 <div class="row">
     <!-- The cover image -->
